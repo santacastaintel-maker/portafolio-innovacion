@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pantalla de Carga - Fitness Flow</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=Outfit:wght@200;300;400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "brand-black": "#050507",
+                        "brand-magenta": "#d946ef", // Neon magenta
+                        "brand-cyan": "#00f0ff",    // Electric blue
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "elegant": ["Outfit", "sans-serif"]
+                    },
+                    backgroundImage: {
+                        'splash-gradient': 'radial-gradient(circle at 50% 40%, #1a1a2e 0%, #000000 80%)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black font-display antialiased h-[100dvh] w-full overflow-hidden flex flex-col justify-between relative selection:bg-brand-magenta selection:text-white">
+<div class="absolute inset-0 bg-splash-gradient z-0"></div>
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_20%,rgba(0,0,0,0.9)_100%)] pointer-events-none z-0"></div>
+<div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-cyan/5 rounded-full blur-[100px] pointer-events-none z-0 opacity-60"></div>
+<div class="absolute bottom-1/3 right-1/4 w-80 h-80 bg-brand-magenta/5 rounded-full blur-[100px] pointer-events-none z-0 opacity-60"></div>
+<div class="relative z-10 flex-1 flex flex-col items-center justify-center w-full px-8">
+<div class="flex flex-col items-center gap-12">
+<div class="flex flex-col items-center transform scale-110">
+<div class="relative mb-6 group">
+<div class="absolute inset-0 bg-gradient-to-tr from-brand-cyan to-brand-magenta blur-2xl opacity-40 rounded-full group-hover:opacity-50 transition-opacity duration-700"></div>
+<div class="relative z-10 p-5 rounded-2xl bg-[#0a0a0a] border border-white/10 shadow-2xl shadow-black/50 ring-1 ring-white/5">
+<span class="material-symbols-outlined text-6xl text-transparent bg-clip-text bg-gradient-to-br from-brand-cyan via-white to-brand-magenta">
+                            fitness_center
+                        </span>
+</div>
+</div>
+<div class="text-center">
+<h1 class="text-5xl font-black tracking-tighter text-white drop-shadow-[0_4px_25px_rgba(0,0,0,0.8)] leading-none">
+                        FITNESS
+                        <span class="block mt-1 text-transparent bg-clip-text bg-gradient-to-r from-brand-magenta via-purple-300 to-brand-cyan drop-shadow-[0_0_20px_rgba(217,70,239,0.3)]">
+                            FLOW
+                        </span>
+</h1>
+</div>
+</div>
+<div class="mt-4 relative flex items-center justify-center h-16 w-16">
+<div class="absolute inset-0 rounded-full border-2 border-white/5"></div>
+<div class="absolute inset-0 rounded-full border-t-2 border-r-2 border-brand-cyan rotate-[135deg] shadow-[0_0_15px_rgba(0,240,255,0.6)]"></div>
+<div class="w-1 h-1 rounded-full bg-brand-magenta shadow-[0_0_10px_#d946ef]"></div>
+</div>
+</div>
+</div>
+<div class="relative z-10 pb-16 w-full text-center">
+<p class="font-elegant text-white/80 text-sm font-light tracking-[0.35em] uppercase drop-shadow-lg">
+            Tu gimnasio, tu ritmo
+        </p>
+<div class="mt-4 w-8 h-[1px] bg-gradient-to-r from-transparent via-white/20 to-transparent mx-auto"></div>
+</div>
+
+</body></html>

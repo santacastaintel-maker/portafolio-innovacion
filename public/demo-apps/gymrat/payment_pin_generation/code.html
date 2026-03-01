@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness Flow - PIN Generation</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#af25f4",
+              "background-light": "#f7f5f8",
+              "background-dark": "#1c1022",
+              "surface-dark": "#2a1f33",
+            },
+            fontFamily: {
+              "display": ["Space Grotesk", "sans-serif"],
+              "body": ["Noto Sans", "sans-serif"],
+            },
+            boxShadow: {
+                'neon': '0 0 20px rgba(175, 37, 244, 0.4), 0 0 40px rgba(175, 37, 244, 0.2)',
+                'neumorphic-inner': 'inset 2px 2px 5px rgba(0,0,0,0.4), inset -2px -2px 5px rgba(255,255,255,0.05)',
+                'neumorphic-flat': '5px 5px 10px rgba(0,0,0,0.3), -5px -5px 10px rgba(255,255,255,0.02)',
+            },
+            backgroundImage: {
+                'gradient-primary': 'linear-gradient(135deg, #3b82f6 0%, #af25f4 100%)',
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        /* Custom Utilities */
+        .text-glow {
+            text-shadow: 0 0 10px rgba(175, 37, 244, 0.5), 0 0 20px rgba(175, 37, 244, 0.3);
+        }
+        .bg-gradient-radial {
+            background-image: radial-gradient(circle at center, var(--tw-gradient-stops));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex h-full min-h-screen w-full flex-col overflow-hidden max-w-md mx-auto shadow-2xl">
+<!-- Abstract Background Glows -->
+<div class="fixed top-[-20%] right-[-10%] h-[500px] w-[500px] rounded-full bg-primary/20 blur-[100px] pointer-events-none"></div>
+<div class="fixed bottom-[-10%] left-[-20%] h-[400px] w-[400px] rounded-full bg-blue-600/10 blur-[80px] pointer-events-none"></div>
+<!-- Top App Bar -->
+<header class="relative z-10 flex items-center justify-between p-4 pt-6 pb-2">
+<button class="group flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-dark/50 text-white transition-all active:scale-95 hover:bg-surface-dark">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<h2 class="flex-1 text-center text-lg font-bold leading-tight tracking-tight text-white/90">
+                Generate Payment PIN
+            </h2>
+<div class="size-10"></div> <!-- Spacer for alignment -->
+</header>
+<!-- Main Content -->
+<main class="relative z-10 flex flex-1 flex-col items-center justify-center px-6 py-8">
+<!-- Instructions -->
+<div class="mb-12 text-center">
+<div class="mb-2 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[16px] text-primary">lock</span>
+<span class="text-xs font-medium uppercase tracking-wider text-white/70">Secure Transaction</span>
+</div>
+</div>
+<!-- PIN Display Container -->
+<div class="relative mb-8 flex w-full flex-col items-center justify-center rounded-3xl border border-white/5 bg-surface-dark/30 p-10 shadow-neumorphic-flat backdrop-blur-md">
+<!-- Inner Shadow Effect Wrapper -->
+<div class="absolute inset-0 rounded-3xl shadow-neumorphic-inner pointer-events-none opacity-50"></div>
+<!-- PIN -->
+<h1 class="text-glow relative z-10 text-[64px] font-bold leading-none tracking-[0.2em] text-white">
+                    8 4 2 1
+                </h1>
+<!-- Dictate Label -->
+<p class="mt-6 text-sm font-medium tracking-widest text-[#b09cba] opacity-80">
+                    DICTATE TO MEMBER
+                </p>
+</div>
+<!-- Timer -->
+<div class="mb-8 flex w-full max-w-[280px] items-center justify-between gap-4">
+<div class="flex flex-1 flex-col items-center gap-1 rounded-2xl bg-surface-dark/40 p-3 ring-1 ring-white/5">
+<span class="text-2xl font-bold text-white">01</span>
+<span class="text-[10px] uppercase tracking-wider text-white/50">Minutes</span>
+</div>
+<div class="flex flex-col gap-1 items-center justify-center">
+<span class="h-1 w-1 rounded-full bg-white/30"></span>
+<span class="h-1 w-1 rounded-full bg-white/30"></span>
+</div>
+<div class="flex flex-1 flex-col items-center gap-1 rounded-2xl bg-surface-dark/40 p-3 ring-1 ring-white/5">
+<span class="text-2xl font-bold text-white">59</span>
+<span class="text-[10px] uppercase tracking-wider text-white/50">Seconds</span>
+</div>
+</div>
+<!-- Refresh Button -->
+<button class="group flex items-center justify-center gap-2 rounded-xl bg-surface-dark px-6 py-3 text-sm font-bold text-white transition-all hover:bg-surface-dark/80 active:scale-95 ring-1 ring-white/10">
+<span class="material-symbols-outlined transition-transform group-hover:rotate-180 group-active:rotate-180">refresh</span>
+<span>Refresh PIN</span>
+</button>
+</main>
+<!-- Bottom Action Area -->
+<footer class="relative z-10 w-full p-6 pb-8">
+<button class="relative w-full overflow-hidden rounded-2xl bg-gradient-primary p-[1px] shadow-neon transition-transform active:scale-[0.98]">
+<div class="relative flex h-14 w-full items-center justify-center rounded-2xl bg-transparent px-6">
+<!-- Gradient overlay for hover effect -->
+<div class="absolute inset-0 bg-white/0 transition-colors hover:bg-white/10"></div>
+<span class="material-symbols-outlined mr-2 text-white">check_circle</span>
+<span class="text-lg font-bold tracking-wide text-white">Confirm Payment Received</span>
+</div>
+</button>
+<p class="mt-4 text-center text-xs text-white/30">
+                Action cannot be undone once confirmed.
+            </p>
+</footer>
+</div>
+</body></html>

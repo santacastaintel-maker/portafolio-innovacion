@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Fitness Flow V2 - Splash Screen</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0ddff2",
+                        "secondary": "#6200ea",
+                        "accent-orange": "#ff5722",
+                        "background-light": "#f5f8f8",
+                        "background-dark": "#0a0c0c",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #0a0c0c;
+        }
+
+        /* Custom Glowing and Fluid Effects */
+        .glow-logo {
+            filter: drop-shadow(0 0 15px rgba(13, 223, 242, 0.6)) drop-shadow(0 0 30px rgba(98, 0, 234, 0.4));
+        }
+
+        .fluid-shape-1 {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+            background: linear-gradient(45deg, #0ddff2, #6200ea);
+            opacity: 0.15;
+            filter: blur(40px);
+        }
+
+        .fluid-shape-2 {
+            border-radius: 70% 30% 30% 70% / 60% 40% 60% 40%;
+            background: linear-gradient(135deg, #6200ea, #ff5722);
+            opacity: 0.1;
+            filter: blur(50px);
+        }
+
+        .spark {
+            width: 4px;
+            height: 4px;
+            background-color: #ff5722;
+            box-shadow: 0 0 8px #ff5722;
+            border-radius: 50%;
+            position: absolute;
+        }
+
+        .ios-container {
+            width: 390px;
+            height: 844px;
+            margin: auto;
+            position: relative;
+            overflow: hidden;
+            border: 8px solid #1a1a1a;
+            border-radius: 3rem;
+            background: #0a0c0c;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="font-display bg-background-light dark:bg-background-dark flex items-center justify-center min-h-screen">
+    <!-- Mobile Frame Mockup -->
+    <div class="ios-container relative flex flex-col items-center justify-between py-16 px-8 select-none shadow-2xl">
+        <!-- Background Fluid Aesthetics -->
+        <div class="absolute top-[-10%] left-[-20%] w-[120%] h-[60%] fluid-shape-1"></div>
+        <div class="absolute bottom-[-5%] right-[-10%] w-[100%] h-[50%] fluid-shape-2"></div>
+        <!-- Spark Accents -->
+        <div class="spark top-1/4 left-1/4"></div>
+        <div class="spark top-1/3 right-10"></div>
+        <div class="spark bottom-1/4 left-20"></div>
+        <div class="spark top-20 right-1/4"></div>
+        <!-- iOS Status Bar Mock -->
+        <div class="absolute top-0 w-full flex justify-between px-10 pt-4 text-white/90 text-xs font-semibold z-10">
+            <span>9:41</span>
+            <div class="flex gap-1 items-center">
+                <span class="material-icons text-xs">signal_cellular_alt</span>
+                <span class="material-icons text-xs">wifi</span>
+                <span class="material-icons text-xs rotate-90">battery_full</span>
+            </div>
+        </div>
+        <!-- Spacer -->
+        <div></div>
+        <!-- Central Logo Section -->
+        <div class="relative z-20 flex flex-col items-center">
+            <!-- Animated "Alive" Logo -->
+            <div class="relative w-32 h-32 flex items-center justify-center">
+                <!-- Glowing Outer Rings -->
+                <div class="absolute inset-0 bg-primary/20 rounded-full blur-2xl scale-125"></div>
+                <div class="absolute inset-0 border-2 border-primary/30 rounded-full scale-110"></div>
+                <!-- Main Icon Body -->
+                <div
+                    class="relative bg-background-dark w-24 h-24 rounded-3xl flex items-center justify-center shadow-inner border border-white/10 glow-logo">
+                    <div class="text-primary text-6xl flex items-center justify-center">
+                        <span class="material-icons text-6xl">bolt</span>
+                    </div>
+                </div>
+            </div>
+            <!-- App Name -->
+            <div class="mt-6 flex flex-col items-center">
+                <h1 class="text-3xl font-bold tracking-tighter text-white">
+                    FITNESS<span class="text-primary">FLOW</span>
+                </h1>
+                <div class="h-1 w-12 bg-gradient-to-r from-primary to-secondary rounded-full mt-2"></div>
+            </div>
+        </div>
+        <!-- Bottom Loading & Slogan Section -->
+        <div class="relative z-20 w-full flex flex-col items-center gap-8">
+            <!-- Slogan -->
+            <p class="text-white/60 uppercase tracking-[0.3em] text-[10px] font-medium text-center">
+                Tu progreso empieza aquí
+            </p>
+            <!-- Loading Bar Container -->
+            <div class="w-full space-y-3">
+                <div class="w-full h-[6px] bg-white/10 rounded-full overflow-hidden backdrop-blur-md">
+                    <!-- Progress Fill -->
+                    <div
+                        class="h-full w-[65%] bg-gradient-to-r from-primary via-primary to-secondary rounded-full shadow-[0_0_10px_rgba(13,223,242,0.5)]">
+                    </div>
+                </div>
+                <div class="flex justify-between items-center w-full px-1">
+                    <span class="text-[10px] text-white/40 font-medium">ESTABLECIENDO CONEXIÓN</span>
+                    <span class="text-[10px] text-primary font-bold">65%</span>
+                </div>
+            </div>
+            <!-- Home Indicator (iOS) -->
+            <div class="w-32 h-1 bg-white/20 rounded-full mt-2"></div>
+        </div>
+        <!-- Decorative Background Pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none"
+            style="background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.1) 1px, transparent 0); background-size: 24px 24px;">
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

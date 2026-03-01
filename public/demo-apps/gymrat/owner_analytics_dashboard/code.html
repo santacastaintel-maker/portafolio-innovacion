@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness Flow - Owner Analytics Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#6B4EFF",secondary: "#00F0FF",accent: "#D946EF","background-light": "#F3F4F6",
+                        "background-dark": "#111116",
+                        "card-dark": "#1E1E26",
+                        "card-light": "#FFFFFF",
+                        "text-light": "#1F2937",
+                        "text-dark": "#F9FAFB",
+                    },
+                    fontFamily: {
+                        display: ["Outfit", "sans-serif"],
+                        sans: ["Outfit", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "1rem",
+                        "2xl": "1.5rem",
+                        "3xl": "2rem",
+                    },
+                    boxShadow: {
+                        'neon-cyan': '0 0 10px rgba(0, 240, 255, 0.5)',
+                        'neon-purple': '0 0 15px rgba(107, 78, 255, 0.4)',
+                    }
+                },
+            },
+        };
+    </script>
+<style>.neon-text-cyan {
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+        }
+        .neon-border {
+            box-shadow: 0 0 5px rgba(255, 255, 255, 0.1);
+        }::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #374151;
+            border-radius: 4px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-sans antialiased text-text-light dark:text-text-dark transition-colors duration-200">
+<div class="max-w-md mx-auto min-h-screen relative pb-20 overflow-hidden bg-background-light dark:bg-background-dark shadow-2xl">
+<header class="pt-12 px-6 pb-4 flex justify-between items-center bg-transparent sticky top-0 z-10 backdrop-blur-md">
+<h1 class="text-2xl font-bold tracking-wide">Owner Dashboard</h1>
+<button class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-800 transition-colors">
+<span class="material-icons-outlined text-gray-600 dark:text-gray-300">settings</span>
+</button>
+</header>
+<div class="px-6 mb-6">
+<div class="relative">
+<span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+<span class="material-icons-outlined text-gray-400">search</span>
+</span>
+<input class="w-full bg-card-light dark:bg-card-dark text-gray-800 dark:text-gray-200 rounded-xl py-3 pl-10 pr-4 border border-gray-200 dark:border-gray-800 focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent placeholder-gray-400 dark:placeholder-gray-500 shadow-sm transition-all" placeholder="Buscar Socio / Search Member" type="text"/>
+</div>
+</div>
+<div class="px-6 grid grid-cols-2 gap-4 mb-6">
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 flex flex-col items-center justify-center relative shadow-sm dark:shadow-none border border-gray-100 dark:border-gray-800">
+<div class="relative w-24 h-24 mb-2 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-gray-200 dark:text-gray-700" cx="50%" cy="50%" fill="transparent" r="40" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-secondary drop-shadow-[0_0_4px_rgba(0,240,255,0.6)]" cx="50%" cy="50%" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="60" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center">
+<span class="text-lg font-bold text-gray-900 dark:text-white">$1500</span>
+</div>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Cash Today</p>
+</div>
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-4 flex flex-col items-center justify-center relative shadow-sm dark:shadow-none border border-gray-100 dark:border-gray-800">
+<div class="relative w-24 h-24 mb-2 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-gray-200 dark:text-gray-700" cx="50%" cy="50%" fill="transparent" r="40" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-accent drop-shadow-[0_0_4px_rgba(217,70,239,0.6)]" cx="50%" cy="50%" fill="transparent" r="40" stroke="currentColor" stroke-dasharray="251.2" stroke-dashoffset="100" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex items-center justify-center flex-col">
+<span class="text-lg font-bold text-gray-900 dark:text-white">50</span>
+<span class="text-[10px] text-gray-500 uppercase">min avg</span>
+</div>
+</div>
+<p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Avg Workout Time</p>
+</div>
+</div>
+<div class="px-6 mb-8">
+<div class="bg-card-light dark:bg-card-dark rounded-2xl p-6 shadow-sm dark:shadow-none border border-gray-100 dark:border-gray-800 flex items-center justify-between">
+<div>
+<h2 class="text-5xl font-bold text-secondary neon-text-cyan tracking-tight">1500</h2>
+</div>
+<div class="flex flex-col items-end">
+<span class="text-sm text-gray-500 dark:text-gray-400">Total Visits</span>
+<div class="flex items-center space-x-1 mt-1">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-gray-400">50 active now</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-6 mb-6">
+<h3 class="text-lg font-semibold mb-4 text-gray-800 dark:text-gray-200 flex items-center">
+                Live Audit Feed
+                <span class="ml-2 w-2 h-2 bg-red-500 rounded-full animate-pulse"></span>
+</h3>
+<div class="space-y-3">
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-xl flex items-center space-x-4 border border-gray-100 dark:border-gray-800 shadow-sm transition-transform hover:scale-[1.01]">
+<div class="w-10 h-10 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center flex-shrink-0 text-purple-600 dark:text-purple-400">
+<span class="material-icons-outlined text-xl">payments</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-medium text-gray-900 dark:text-gray-100 truncate">
+<span class="font-bold text-secondary">14:30</span> - Juan P. paid to Carlos
+                        </p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Membership renewal ($500)</p>
+</div>
+<span class="material-icons-outlined text-gray-400 text-sm">chevron_right</span>
+</div>
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-xl flex items-center space-x-4 border border-gray-100 dark:border-gray-800 shadow-sm transition-transform hover:scale-[1.01]">
+<div class="w-10 h-10 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center flex-shrink-0 text-blue-600 dark:text-blue-400">
+<span class="material-icons-outlined text-xl">storefront</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-medium text-gray-900 dark:text-gray-100 truncate">
+<span class="font-bold text-secondary">14:20</span> - Juan P. bought water
+                        </p>
+<p class="text-xs text-gray-500 dark:text-gray-400">POS Transaction</p>
+</div>
+<span class="material-icons-outlined text-gray-400 text-sm">chevron_right</span>
+</div>
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-xl flex items-center space-x-4 border border-gray-100 dark:border-gray-800 shadow-sm transition-transform hover:scale-[1.01]">
+<div class="w-10 h-10 rounded-full bg-gray-100 dark:bg-gray-800 flex items-center justify-center flex-shrink-0 text-gray-600 dark:text-gray-400">
+<span class="material-icons-outlined text-xl">door_front</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-medium text-gray-900 dark:text-gray-100 truncate">
+<span class="font-bold text-secondary">12:30</span> - Alete: Box door open
+                        </p>
+<p class="text-xs text-gray-500 dark:text-gray-400">Access Log - ID 8811</p>
+</div>
+<span class="material-icons-outlined text-gray-400 text-sm">chevron_right</span>
+</div>
+</div>
+</div>
+<div class="px-6 flex space-x-4 mb-6">
+<button class="flex-1 bg-gradient-to-r from-pink-500 to-purple-600 text-white py-3 px-4 rounded-xl font-semibold text-sm shadow-lg shadow-purple-500/30 active:scale-95 transition-transform flex items-center justify-center">
+<span class="material-icons-outlined text-lg mr-2">point_of_sale</span>
+                Corte de Caja
+            </button>
+<button class="flex-1 bg-secondary text-gray-900 py-3 px-4 rounded-xl font-bold text-sm shadow-lg shadow-cyan-500/30 active:scale-95 transition-transform flex items-center justify-center">
+<span class="material-icons-outlined text-lg mr-2">smart_toy</span>
+                Ask AI Coach
+            </button>
+</div>
+<div class="px-6 mb-24">
+<div class="bg-card-light dark:bg-card-dark p-4 rounded-xl flex items-center space-x-4 border border-gray-100 dark:border-gray-800 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center flex-shrink-0 text-orange-600 dark:text-orange-400">
+<span class="material-icons-outlined text-xl">inventory_2</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-semibold text-gray-900 dark:text-gray-100">
+                        STOCK PROTEÍNA INSTANTÁNEA
+                    </p>
+<p class="text-xs text-orange-500 font-medium">Low Stock: 13 Units left</p>
+</div>
+<span class="material-icons-outlined text-gray-400 text-sm">chevron_right</span>
+</div>
+</div>
+<nav class="fixed bottom-0 w-full max-w-md bg-card-light/90 dark:bg-card-dark/90 backdrop-blur-lg border-t border-gray-200 dark:border-gray-800 pb-6 pt-3 px-6 z-20">
+<div class="flex justify-between items-center">
+<button class="flex flex-col items-center justify-center text-gray-400 hover:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">home</span>
+<span class="text-[10px] mt-1">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-gray-400 hover:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">people</span>
+<span class="text-[10px] mt-1">Staff</span>
+</button>
+<div class="relative -top-5">
+<button class="w-14 h-14 bg-primary rounded-full flex items-center justify-center shadow-lg shadow-primary/50 text-white transform hover:scale-110 transition-transform border-4 border-background-light dark:border-background-dark">
+<span class="material-icons-outlined text-2xl">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center justify-center text-gray-400 hover:text-primary transition-colors">
+<span class="material-icons-outlined text-2xl">fitness_center</span>
+<span class="text-[10px] mt-1">Gym</span>
+</button>
+<button class="flex flex-col items-center justify-center text-primary">
+<span class="material-icons-outlined text-2xl">analytics</span>
+<span class="text-[10px] mt-1 font-medium">Stats</span>
+</button>
+</div>
+</nav>
+</div>
+<script>
+        // Force dark mode for the preview based on the prompt's aesthetic request, 
+        // though the system respects system preferences or manual toggle in a real app.
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+             document.documentElement.classList.add('dark');
+        } else {
+             // Defaulting to dark for the "premium neon dark mode aesthetic" requested
+             document.documentElement.classList.add('dark');
+        }
+    </script>
+
+</body></html>

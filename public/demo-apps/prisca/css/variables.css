@@ -1,0 +1,80 @@
+/* ========================================
+   PRISCA .925 — Design Tokens
+   ======================================== */
+
+:root {
+  /* ---- Colors ---- */
+  --charcoal:       #121212;
+  --charcoal-light: #1A1A1A;
+  --card-bg:        #1E1E1E;
+  --card-bg-hover:  #252525;
+  --border-subtle:  rgba(255, 255, 255, 0.06);
+  --border-gold:    rgba(212, 175, 55, 0.18);
+
+  --gold-primary:   #D4AF37;
+  --gold-accent:    #C4A062;
+  --gold-light:     #E8D48B;
+  --gold-dark:      #A68B2A;
+  --gold-glow:      rgba(212, 175, 55, 0.25);
+
+  --off-white:      #FAF9F6;
+  --text-primary:   #FAF9F6;
+  --text-secondary: rgba(250, 249, 246, 0.55);
+  --text-muted:     rgba(250, 249, 246, 0.3);
+
+  --success:        #4ADE80;
+  --danger:         #F87171;
+  --warning:        #FBBF24;
+  --info:           #60A5FA;
+
+  /* ---- Typography ---- */
+  --font-display:   'Cinzel', serif;
+  --font-body:      'Manrope', sans-serif;
+
+  --fs-xs:    1rem;     /* 10px */
+  --fs-sm:    1.1rem;   /* 11px */
+  --fs-base:  1.4rem;   /* 14px */
+  --fs-md:    1.6rem;   /* 16px */
+  --fs-lg:    2rem;     /* 20px */
+  --fs-xl:    2.4rem;   /* 24px */
+  --fs-2xl:   3.2rem;   /* 32px */
+  --fs-3xl:   4rem;     /* 40px */
+
+  /* ---- Spacing ---- */
+  --space-1:  0.4rem;
+  --space-2:  0.8rem;
+  --space-3:  1.2rem;
+  --space-4:  1.6rem;
+  --space-5:  2rem;
+  --space-6:  2.4rem;
+  --space-8:  3.2rem;
+  --space-10: 4rem;
+  --space-12: 4.8rem;
+
+  /* ---- Border Radius ---- */
+  --radius-sm:   0.6rem;
+  --radius-md:   1.2rem;
+  --radius-lg:   1.6rem;
+  --radius-xl:   2rem;
+  --radius-full: 50rem;
+
+  /* ---- Shadows ---- */
+  --shadow-card:    0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-gold:    0 8px 30px rgba(212, 175, 55, 0.2);
+  --shadow-elevated:0 12px 40px rgba(0, 0, 0, 0.5);
+
+  /* ---- Transitions ---- */
+  --transition-fast:   0.15s ease;
+  --transition-base:   0.25s ease;
+  --transition-smooth: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ---- Z-index ---- */
+  --z-nav:     100;
+  --z-modal:   200;
+  --z-toast:   300;
+  --z-overlay: 150;
+
+  /* ---- Layout ---- */
+  --nav-height: 7.2rem;
+  --max-width:  48rem;
+}

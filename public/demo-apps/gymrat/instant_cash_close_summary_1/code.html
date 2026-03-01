@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Instant Cash Close Summary - Fitness Flow</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d59f2",
+                        "neon-green": "#39ff14", // Added for the specific request
+                        "background-light": "#f5f6f8",
+                        "background-dark": "#101622",
+                        "surface-dark": "#1a2130", // Slightly lighter dark for cards
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'neon-green': '0 0 10px rgba(57, 255, 20, 0.5), 0 0 20px rgba(57, 255, 20, 0.3)',
+                        'neumorphic': '5px 5px 10px rgba(0,0,0,0.3), -5px -5px 10px rgba(255,255,255,0.05)',
+                        'neumorphic-inner': 'inset 3px 3px 6px rgba(0,0,0,0.5), inset -3px -3px 6px rgba(255,255,255,0.05)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-glow {
+            text-shadow: 0 0 8px rgba(13, 89, 242, 0.6);
+        }
+        .neon-border {
+            box-shadow: 0 0 5px #0d59f2, inset 0 0 5px #0d59f2; 
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex flex-col font-display text-white">
+<!-- App Container -->
+<div class="relative flex flex-col h-full w-full max-w-md mx-auto min-h-screen bg-background-light dark:bg-background-dark overflow-x-hidden pb-10">
+<!-- Top App Bar -->
+<header class="flex items-center px-4 py-3 justify-between sticky top-0 z-10 bg-background-dark/95 backdrop-blur-sm border-b border-white/5">
+<button class="flex items-center justify-center p-2 rounded-full hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-white text-[24px]">arrow_back</span>
+</button>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Instant Cash Close</h2>
+<div class="w-10"></div> <!-- Spacer for alignment -->
+</header>
+<!-- Headline Date -->
+<div class="px-4 pt-6 pb-2 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-dark border border-white/5">
+<span class="material-symbols-outlined text-primary text-[16px]">schedule</span>
+<span class="text-gray-400 text-sm font-medium">Oct 24, 2023 • 9:45 PM</span>
+</div>
+</div>
+<!-- Hero Summary Card (Neumorphic) -->
+<section class="p-4">
+<div class="relative overflow-hidden rounded-2xl bg-surface-dark shadow-neumorphic p-6 border border-white/5">
+<!-- Background decorative element -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 blur-[50px] rounded-full -mr-10 -mt-10 pointer-events-none"></div>
+<div class="flex flex-col gap-5 relative z-10">
+<!-- Metrics Row -->
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-1 p-3 rounded-lg bg-background-dark/50 shadow-neumorphic-inner">
+<span class="text-gray-400 text-xs uppercase tracking-wider font-semibold">Cash Expected</span>
+<span class="text-white text-lg font-bold">$1,250.00</span>
+</div>
+<div class="flex flex-col gap-1 p-3 rounded-lg bg-background-dark/50 shadow-neumorphic-inner">
+<span class="text-gray-400 text-xs uppercase tracking-wider font-semibold">Digital Payouts</span>
+<span class="text-white text-lg font-bold">$3,400.00</span>
+</div>
+</div>
+<div class="h-px w-full bg-gradient-to-r from-transparent via-white/10 to-transparent"></div>
+<!-- Final Balance -->
+<div class="flex flex-col items-center justify-center pt-2">
+<span class="text-primary text-sm font-medium tracking-widest uppercase mb-1">Total Final Balance</span>
+<div class="text-5xl font-black text-white tracking-tight text-glow flex items-baseline gap-1">
+<span class="text-2xl text-white/60">$</span>4,650<span class="text-2xl text-white/60">.00</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section Header -->
+<div class="px-6 pt-4 pb-2 flex items-center justify-between">
+<h3 class="text-white text-base font-bold uppercase tracking-wider text-opacity-80">Staff Contribution</h3>
+<span class="text-xs text-primary font-medium bg-primary/10 px-2 py-1 rounded">3 Active</span>
+</div>
+<!-- Staff List -->
+<div class="flex flex-col px-4 gap-3">
+<!-- Item 1 -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 shadow-sm">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-10 w-10 ring-2 ring-primary/30" data-alt="Portrait of gym staff member Carlos" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC0ZC5b_M1CAgzyfq5wWXXxVfxedS4adBhgeyYIQiFj3NxAOT10L54jeTyoSyMfjiaAkrEvASf7VcPiaiJ8qx5CkBOfFNDb1eN7HOsl2Zu2UZWmTNlqfnlDNxWQ10SnYOjEogRxrtVTWrYMexzE5YciSVYQKlcQ2I_1qmJirdcHZzZMKPQcMi0017Kah-oSixm_mmM2cFqYjODeIx4KLVQCzR5qhFpaPnVJRxXcOoVqv2DF1hBHtvRm8RaXqzd22Ofwoxp5Cj9j5XqR");'>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-white text-base font-semibold leading-tight">Carlos R.</p>
+<p class="text-xs text-gray-400">Personal Trainer</p>
+</div>
+<div class="text-right">
+<p class="text-white text-lg font-bold tracking-tight">$1,200.00</p>
+<div class="flex items-center justify-end gap-1 text-[10px] text-neon-green">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+                        Verified
+                    </div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 shadow-sm">
+<div class="bg-center bg-no-repeat bg-cover rounded-full h-10 w-10 ring-2 ring-primary/30" data-alt="Portrait of gym staff member Marta" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNotAyWDfgfHlM-JT9zeQD1Zzvp4-jZUXh6Xe1eIxMxi7PN5zT_ZOYbf4doilSpjQDSxzezEilTo5MXw6QgC6pSHk_tG9oh7jjyEOJgvhgD-MKTQhMORrpRiBhN70e9S3EcX1pMGCpTVhP9cY7wAiJ15jC0okX2se5rzOtJpUg420CMqacxxlXRh4rHDYYtvq-9jQAaz2BcY8kEhNos1my1zrMyp8lrWlNmsDg6CwnpKMqzXzZSbUfLI3lGg1U2UWIgQq9Nqav2fx1");'>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-white text-base font-semibold leading-tight">Marta S.</p>
+<p class="text-xs text-gray-400">Shift Lead</p>
+</div>
+<div class="text-right">
+<p class="text-white text-lg font-bold tracking-tight">$850.00</p>
+<div class="flex items-center justify-end gap-1 text-[10px] text-neon-green">
+<span class="material-symbols-outlined text-[12px]">verified</span>
+                        Verified
+                    </div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-dark border border-white/5 shadow-sm">
+<div class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/20 ring-2 ring-primary/30 text-primary">
+<span class="material-symbols-outlined text-[20px]">storefront</span>
+</div>
+<div class="flex flex-col flex-1">
+<p class="text-white text-base font-semibold leading-tight">Front Desk</p>
+<p class="text-xs text-gray-400">General Sales</p>
+</div>
+<div class="text-right">
+<p class="text-white text-lg font-bold tracking-tight">$2,600.00</p>
+<div class="flex items-center justify-end gap-1 text-[10px] text-gray-500">
+<span class="material-symbols-outlined text-[12px]">pending</span>
+                        Pending
+                    </div>
+</div>
+</div>
+</div>
+<!-- Footer Actions -->
+<div class="mt-auto px-4 pt-8 pb-6 flex flex-col gap-4">
+<!-- Secondary Action -->
+<button class="flex items-center justify-center gap-2 text-primary hover:text-white transition-colors py-2 text-sm font-medium">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                Download PDF Report
+            </button>
+<!-- Primary Action -->
+<button class="w-full bg-neon-green hover:bg-[#2ed611] text-background-dark h-14 rounded-xl font-bold text-lg uppercase tracking-wide shadow-neon-green transition-all transform active:scale-[0.98] flex items-center justify-center gap-2">
+<span class="material-symbols-outlined font-bold">check_circle</span>
+                Confirm Cash Close
+            </button>
+</div>
+<!-- Bottom safe area spacer -->
+<div class="h-4"></div>
+</div>
+</body></html>

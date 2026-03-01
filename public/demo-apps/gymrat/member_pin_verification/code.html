@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Member PIN Verification</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#af25f4",
+            "background-light": "#f7f5f8",
+            "background-dark": "#1c1022", // Deep charcoal/purple base
+            "surface-dark": "#2d1b36", // Slightly lighter for inputs
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"],
+            "sans": ["Space Grotesk", "sans-serif"],
+          },
+          borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "2xl": "2rem", "full": "9999px"},
+          boxShadow: {
+             'neon': '0 0 10px theme("colors.primary"), 0 0 20px theme("colors.primary")',
+             'neumorphic-inset': 'inset 4px 4px 8px #0e0811, inset -4px -4px 8px #2a1833',
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    /* Custom styles for number input hiding spinners */
+    input[type=number]::-webkit-inner-spin-button, 
+    input[type=number]::-webkit-outer-spin-button { 
+      -webkit-appearance: none; 
+      margin: 0; 
+    }
+    input[type=number] {
+      -moz-appearance: textfield;
+    }
+    
+    .bg-grid-pattern {
+        background-image: linear-gradient(to right, #ffffff05 1px, transparent 1px),
+                          linear-gradient(to bottom, #ffffff05 1px, transparent 1px);
+        background-size: 40px 40px;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white min-h-screen flex flex-col selection:bg-primary selection:text-white overflow-x-hidden">
+<!-- Background Ambience -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<!-- Grid Pattern -->
+<div class="absolute inset-0 bg-grid-pattern opacity-20" data-alt="Subtle geometric grid background pattern"></div>
+<!-- Ambient Gradient Blobs -->
+<div class="absolute top-[-10%] left-[-10%] w-[80vw] h-[80vw] bg-primary/20 rounded-full blur-[100px] mix-blend-screen" data-alt="Abstract purple ambient light glow"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[60vw] h-[60vw] bg-blue-600/10 rounded-full blur-[80px] mix-blend-screen" data-alt="Abstract blue ambient light glow"></div>
+</div>
+<!-- Content Wrapper -->
+<div class="relative z-10 flex flex-col min-h-screen max-w-md mx-auto w-full border-x border-white/5 bg-background-dark/50 backdrop-blur-sm shadow-2xl">
+<!-- Top Bar -->
+<header class="flex items-center justify-between p-4 pt-6">
+<button class="flex items-center justify-center w-10 h-10 rounded-full text-white/70 hover:text-white hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-[24px]">close</span>
+</button>
+<div class="flex items-center gap-2 opacity-80">
+<!-- Logo Icon placeholder -->
+<span class="material-symbols-outlined text-primary">fitness_center</span>
+<span class="text-sm font-bold tracking-widest uppercase text-white/90">Fitness Flow</span>
+</div>
+<div class="w-10"></div> <!-- Spacer for balance -->
+</header>
+<!-- Main Content -->
+<main class="flex-1 flex flex-col px-6 pt-8 pb-6">
+<!-- Headline Group -->
+<div class="mb-12 text-center space-y-3">
+<h1 class="text-3xl font-bold tracking-tight text-white drop-shadow-md leading-tight">
+          Payment Verification
+        </h1>
+<p class="text-white/60 text-base leading-relaxed max-w-[280px] mx-auto">
+          Enter the 4-digit PIN code provided by the front desk staff.
+        </p>
+</div>
+<!-- PIN Input Area -->
+<div class="flex-1 flex flex-col items-center justify-start pt-4">
+<form class="w-full">
+<fieldset class="flex justify-center gap-4 sm:gap-6">
+<!-- Digit 1 -->
+<input aria-label="Digit 1" autofocus="" class="w-[72px] h-[72px] sm:w-20 sm:h-20 text-center text-3xl font-bold bg-background-dark rounded-2xl border border-white/5 shadow-neumorphic-inset text-white focus:outline-none focus:border-primary/50 focus:shadow-[0_0_20px_rgba(175,37,244,0.4)] transition-all duration-200 placeholder-transparent caret-primary" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="0" type="text"/>
+<!-- Digit 2 -->
+<input aria-label="Digit 2" class="w-[72px] h-[72px] sm:w-20 sm:h-20 text-center text-3xl font-bold bg-background-dark rounded-2xl border border-white/5 shadow-neumorphic-inset text-white focus:outline-none focus:border-primary/50 focus:shadow-[0_0_20px_rgba(175,37,244,0.4)] transition-all duration-200 placeholder-transparent caret-primary" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="0" type="text"/>
+<!-- Digit 3 -->
+<input aria-label="Digit 3" class="w-[72px] h-[72px] sm:w-20 sm:h-20 text-center text-3xl font-bold bg-background-dark rounded-2xl border border-white/5 shadow-neumorphic-inset text-white focus:outline-none focus:border-primary/50 focus:shadow-[0_0_20px_rgba(175,37,244,0.4)] transition-all duration-200 placeholder-transparent caret-primary" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="0" type="text"/>
+<!-- Digit 4 -->
+<input aria-label="Digit 4" class="w-[72px] h-[72px] sm:w-20 sm:h-20 text-center text-3xl font-bold bg-background-dark rounded-2xl border border-white/5 shadow-neumorphic-inset text-white focus:outline-none focus:border-primary/50 focus:shadow-[0_0_20px_rgba(175,37,244,0.4)] transition-all duration-200 placeholder-transparent caret-primary" inputmode="numeric" maxlength="1" pattern="[0-9]*" placeholder="0" type="text"/>
+</fieldset>
+<!-- Security Notice -->
+<div class="flex items-center justify-center gap-2 mt-10 text-white/40 text-sm">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+<span>Secure Transaction</span>
+</div>
+</form>
+</div>
+<!-- Actions -->
+<div class="mt-auto space-y-6">
+<!-- Verify Button -->
+<button class="group relative w-full h-14 overflow-hidden rounded-xl shadow-[0_0_20px_rgba(175,37,244,0.3)] transition-all hover:shadow-[0_0_30px_rgba(175,37,244,0.5)] active:scale-[0.98]">
+<!-- Gradient Background -->
+<div class="absolute inset-0 bg-gradient-to-r from-primary to-blue-600 transition-transform duration-300 group-hover:scale-105"></div>
+<!-- Content -->
+<div class="relative flex items-center justify-center gap-2 text-white font-bold tracking-wide">
+<span>VERIFY PAYMENT</span>
+<span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+<!-- Cancel Link -->
+<button class="w-full text-center py-2 text-white/50 hover:text-white hover:underline decoration-primary decoration-2 underline-offset-4 transition-all text-sm font-medium tracking-wide">
+          Cancel Transaction
+        </button>
+</div>
+</main>
+<!-- Bottom Indicator for iOS Home Bar spacing if needed -->
+<div class="h-4"></div>
+</div>
+<script>
+    // Simple script to handle auto-focus movement for the inputs (Simulated interaction)
+    const inputs = document.querySelectorAll('input[type="text"]');
+    
+    inputs.forEach((input, index) => {
+      input.addEventListener('input', (e) => {
+        if(e.target.value.length === 1) {
+          if(index < inputs.length - 1) {
+            inputs[index + 1].focus();
+          }
+        }
+      });
+      
+      input.addEventListener('keydown', (e) => {
+        if(e.key === 'Backspace' && e.target.value === '') {
+          if(index > 0) {
+            inputs[index - 1].focus();
+          }
+        }
+      });
+    });
+  </script>
+</body></html>

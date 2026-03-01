@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Lexend:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap');
+
+/* Base Styles */
+body {
+    background-color: #0f0f13;
+    /* Deep dark background */
+    font-family: 'Lexend', sans-serif;
+    color: #e2e8f0;
+    overflow-x: hidden;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Custom Animations */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 5px rgba(13, 223, 242, 0.2);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(13, 223, 242, 0.6);
+    }
+
+    100% {
+        box-shadow: 0 0 5px rgba(13, 223, 242, 0.2);
+    }
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes neon-flicker {
+
+    0%,
+    19%,
+    21%,
+    23%,
+    25%,
+    54%,
+    56%,
+    100% {
+        text-shadow: 0 0 4px #0ddff2, 0 0 10px #0ddff2, 0 0 20px #0ddff2;
+        opacity: 1;
+    }
+
+    20%,
+    24%,
+    55% {
+        text-shadow: none;
+        opacity: 0.8;
+    }
+}
+
+/* Utility Classes */
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+    animation: pulse-glow 2s infinite;
+}
+
+.animate-slide-up {
+    animation: slide-up 0.8s ease-out forwards;
+}
+
+.text-neon {
+    color: #fff;
+    text-shadow: 0 0 5px #0ddff2, 0 0 10px #0ddff2, 0 0 20px #0ddff2, 0 0 40px #7f13ec;
+}
+
+.bg-glass {
+    background: rgba(28, 28, 34, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bg-gradient-brand {
+    background: linear-gradient(135deg, #0ddff2 0%, #7f13ec 100%);
+}
+
+.text-gradient-brand {
+    background: linear-gradient(135deg, #0ddff2 0%, #7f13ec 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111116;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #33333d;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #7f13ec;
+}

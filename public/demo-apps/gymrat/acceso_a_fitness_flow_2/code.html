@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Acceso a Fitness Flow Actualizado</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0d7ff2",
+                        "background-light": "#f5f7f8", // Not used in this dark-only design, but kept for config
+                        "background-dark": "#101922",
+                        "neon-blue": "#0d7ff2",
+                        "neon-magenta": "#ff00ff",
+                        "neon-lime": "#ccff00",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                    boxShadow: {
+                        'neon-blue': '0 0 10px rgba(13, 127, 242, 0.5), 0 0 20px rgba(13, 127, 242, 0.3)',
+                        'neon-magenta': '0 0 10px rgba(255, 0, 255, 0.5), 0 0 20px rgba(255, 0, 255, 0.3)',
+                        'neon-lime': '0 0 10px rgba(204, 255, 0, 0.5), 0 0 20px rgba(204, 255, 0, 0.3)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>.glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-white font-display antialiased selection:bg-primary selection:text-white">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden bg-[#0a0c10]">
+<div class="flex items-center justify-center pt-8 pb-4">
+<div class="flex flex-col items-center gap-2">
+<div class="relative flex items-center justify-center p-3 rounded-full border border-primary/30 shadow-[0_0_15px_rgba(13,127,242,0.4)] bg-[#111418]">
+<span class="material-symbols-outlined text-primary" style="font-size: 32px;">fitness_center</span>
+</div>
+<h2 class="text-white text-sm font-bold tracking-widest uppercase text-primary drop-shadow-[0_0_5px_rgba(13,127,242,0.8)]">Fitness Flow</h2>
+</div>
+</div>
+<div class="px-6 pt-4 pb-2 text-center">
+<h1 class="text-white text-4xl font-extrabold tracking-tight mb-2">Bienvenido</h1>
+<p class="text-slate-400 text-sm font-medium">Selecciona tu perfil para acceder</p>
+</div>
+<div class="w-full max-w-md mx-auto p-4">
+<div class="grid grid-cols-3 gap-3">
+<button class="group relative flex flex-col items-center justify-center gap-3 rounded-xl p-4 transition-all duration-300 bg-[#161b22] border-2 border-neon-blue shadow-neon-blue">
+<div class="rounded-full bg-neon-blue/10 p-2 text-neon-blue group-hover:bg-neon-blue/20 transition-colors">
+<span class="material-symbols-outlined filled">person</span>
+</div>
+<p class="text-xs font-bold tracking-wider text-white">SOCIO</p>
+<div class="absolute top-2 right-2 h-2 w-2 rounded-full bg-neon-blue shadow-[0_0_5px_#0d7ff2]"></div>
+</button>
+<button class="group relative flex flex-col items-center justify-center gap-3 rounded-xl p-4 transition-all duration-300 bg-[#111418] border border-gray-800 hover:border-neon-magenta hover:shadow-neon-magenta opacity-70 hover:opacity-100">
+<div class="rounded-full bg-[#1e1e1e] p-2 text-gray-400 group-hover:text-neon-magenta transition-colors">
+<span class="material-symbols-outlined">badge</span>
+</div>
+<p class="text-xs font-bold tracking-wider text-gray-400 group-hover:text-white">EDS</p>
+</button>
+<button class="group relative flex flex-col items-center justify-center gap-3 rounded-xl p-4 transition-all duration-300 bg-[#111418] border border-gray-800 hover:border-neon-lime hover:shadow-neon-lime opacity-70 hover:opacity-100">
+<div class="rounded-full bg-[#1e1e1e] p-2 text-gray-400 group-hover:text-neon-lime transition-colors">
+<span class="material-symbols-outlined">diamond</span>
+</div>
+<p class="text-xs font-bold tracking-wider text-gray-400 group-hover:text-white">TOP</p>
+</button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-md mx-auto px-6 py-4 flex flex-col gap-5 animate-in slide-in-from-bottom-4 fade-in duration-500">
+<div class="flex flex-col gap-2">
+<label class="text-xs font-semibold uppercase tracking-wider text-slate-400 ml-1">Correo electrónico</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-slate-500 material-symbols-outlined text-[20px]">mail</span>
+<input class="w-full bg-[#161b22] text-white placeholder-slate-600 rounded-xl border border-gray-800 focus:border-neon-blue focus:ring-1 focus:ring-neon-blue focus:outline-none py-4 pl-12 pr-4 transition-all" placeholder="ejemplo@fitnessflow.com" type="email" value="juan.perez@email.com"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-semibold uppercase tracking-wider text-slate-400 ml-1">Contraseña</label>
+<div class="relative flex items-center">
+<span class="absolute left-4 text-slate-500 material-symbols-outlined text-[20px]">lock</span>
+<input class="w-full bg-[#161b22] text-white placeholder-slate-600 rounded-xl border border-gray-800 focus:border-neon-blue focus:ring-1 focus:ring-neon-blue focus:outline-none py-4 pl-12 pr-12 transition-all" placeholder="••••••••" type="password" value="password123"/>
+<button class="absolute right-4 text-slate-500 hover:text-white transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">visibility_off</span>
+</button>
+</div>
+</div>
+<div class="flex justify-end">
+<a class="text-sm text-slate-500 hover:text-primary transition-colors" href="#">¿Olvidaste tu contraseña?</a>
+</div>
+<div class="flex-1 min-h-[10px]"></div>
+<button class="w-full rounded-xl bg-gradient-to-r from-neon-blue to-purple-600 p-4 font-bold text-white shadow-lg shadow-blue-900/40 hover:shadow-blue-900/60 active:scale-[0.98] transition-all uppercase tracking-wide text-sm flex items-center justify-center gap-2">
+<span>Acceder</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+<div class="mt-4 flex justify-center pb-8">
+<a class="text-xs text-slate-600 hover:text-slate-400 underline decoration-slate-600/50 underline-offset-4 transition-colors" href="#">Aviso de privacidad</a>
+</div>
+</div>
+<div class="fixed top-[-20%] left-[-10%] w-[50%] h-[50%] rounded-full bg-primary/10 blur-[120px] pointer-events-none z-[-1]"></div>
+<div class="fixed bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-purple-600/10 blur-[100px] pointer-events-none z-[-1]"></div>
+</div>
+
+</body></html>

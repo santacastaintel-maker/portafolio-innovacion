@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>PRISCA .925 — Joyería de Plata Premium</title>
+  <meta name="description" content="PRISCA .925 — Atelier de joyería de plata ley .925 desde Taxco, Guerrero. Catálogo, inventario y atención personalizada.">
+  <meta name="theme-color" content="#121212">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Modal Overlay -->
+  <div id="modal-overlay" class="modal-overlay">
+    <div class="modal" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <!-- App Shell -->
+  <div class="app-shell">
+
+    <!-- ========== VIEW: Dashboard (Panel) ========== -->
+    <section id="view-dashboard" class="view" aria-label="Panel de Control">
+    </section>
+
+    <!-- ========== VIEW: Inventory (Bóveda) ========== -->
+    <section id="view-inventory" class="view" aria-label="Inventario">
+    </section>
+
+    <!-- ========== VIEW: Sales (Ventas) ========== -->
+    <section id="view-sales" class="view" aria-label="Ventas">
+    </section>
+
+    <!-- ========== VIEW: Chatbot ========== -->
+    <section id="view-chat" class="view" aria-label="Asistente">
+    </section>
+
+  </div>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Navegación principal">
+    <button class="nav-item is-active" data-view="dashboard" aria-label="Panel">
+      <span class="material-symbols-outlined">dashboard</span>
+      <span class="nav-item__label">Panel</span>
+    </button>
+    <button class="nav-item" data-view="inventory" aria-label="Bóveda">
+      <span class="material-symbols-outlined">diamond</span>
+      <span class="nav-item__label">Bóveda</span>
+    </button>
+    <button class="nav-item" data-view="sales" aria-label="Ventas">
+      <span class="material-symbols-outlined">analytics</span>
+      <span class="nav-item__label">Ventas</span>
+    </button>
+    <button class="nav-item" data-view="chat" aria-label="Chat">
+      <span class="material-symbols-outlined">chat</span>
+      <span class="nav-item__label">Chat</span>
+    </button>
+  </nav>
+
+  <!-- App Script -->
+  <script type="module" src="js/app.js"></script>
+
+</body>
+</html>

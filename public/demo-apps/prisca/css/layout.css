@@ -1,0 +1,330 @@
+/* ========================================
+   PRISCA .925 — Layout
+   ======================================== */
+
+/* ---- App Shell ---- */
+.app-shell {
+    min-height: 100dvh;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding-bottom: var(--nav-height);
+    position: relative;
+}
+
+/* ---- Views ---- */
+.view {
+    display: none;
+    padding: var(--space-5);
+    animation: fadeIn 0.3s ease;
+}
+
+.view.is-active {
+    display: block;
+}
+
+/* ---- Page Header ---- */
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: var(--space-5);
+}
+
+.page-header__brand {
+    display: flex;
+    flex-direction: column;
+}
+
+.page-header__subtitle {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    color: var(--gold-primary);
+    font-weight: 700;
+}
+
+.page-header__title {
+    font-family: var(--font-display);
+    font-size: var(--fs-2xl);
+    color: var(--gold-primary);
+    letter-spacing: 0.04em;
+}
+
+.page-header__avatar {
+    width: 4.4rem;
+    height: 4.4rem;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--border-gold);
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--card-bg);
+}
+
+.page-header__avatar .material-symbols-outlined {
+    font-size: 2.4rem;
+    color: var(--gold-accent);
+}
+
+/* ---- Section headings ---- */
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+}
+
+.section-heading__title {
+    font-family: var(--font-display);
+    font-size: var(--fs-lg);
+    color: var(--gold-primary);
+}
+
+.section-heading__action {
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.section-heading__action:hover {
+    color: var(--gold-primary);
+}
+
+/* ---- Metal Prices Bar ---- */
+.metal-bar {
+    display: flex;
+    gap: var(--space-3);
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+}
+
+/* ---- Filter Pills Row ---- */
+.filter-row {
+    display: flex;
+    gap: var(--space-2);
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+    margin-bottom: var(--space-4);
+}
+
+/* ---- Product Grid ---- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+}
+
+/* ---- Task List ---- */
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+/* ---- Activity List ---- */
+.activity-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+/* ---- Social Row ---- */
+.social-row {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-4);
+    flex-wrap: wrap;
+}
+
+/* ---- Stats Row ---- */
+.stats-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-5);
+}
+
+/* ---- Chat Layout ---- */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: calc(100dvh - var(--nav-height));
+    padding: 0;
+}
+
+.chat-header {
+    padding: var(--space-4) var(--space-5);
+    border-bottom: 1px solid var(--border-gold);
+    background: var(--charcoal);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--space-5);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+.chat-welcome {
+    text-align: center;
+    padding: var(--space-5) 0;
+}
+
+.chat-welcome__title {
+    font-family: var(--font-display);
+    font-size: var(--fs-lg);
+    color: var(--gold-primary);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: var(--space-2);
+}
+
+.chat-welcome__subtitle {
+    font-size: var(--fs-sm);
+    color: var(--text-secondary);
+}
+
+.chat-quick-actions {
+    display: flex;
+    gap: var(--space-2);
+    overflow-x: auto;
+    padding: var(--space-3) var(--space-5);
+    border-top: 1px solid var(--border-subtle);
+}
+
+.chat-metal-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-2) var(--space-5);
+    background: linear-gradient(135deg, var(--gold-primary) 0%, var(--gold-accent) 100%);
+    color: var(--charcoal);
+    font-size: var(--fs-sm);
+    font-weight: 700;
+}
+
+.chat-input-bar {
+    padding: var(--space-3) var(--space-5);
+    display: flex;
+    gap: var(--space-3);
+    align-items: center;
+    background: var(--charcoal);
+    border-top: 1px solid var(--border-subtle);
+}
+
+.chat-input {
+    flex: 1;
+    padding: var(--space-3) var(--space-4);
+    background: var(--card-bg);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-full);
+    color: var(--text-primary);
+    font-size: var(--fs-base);
+}
+
+.chat-input::placeholder {
+    color: var(--text-muted);
+}
+
+.chat-input:focus {
+    border-color: var(--gold-primary);
+}
+
+/* ---- Bottom Navigation ---- */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: var(--max-width);
+    height: var(--nav-height);
+    background: var(--charcoal);
+    border-top: 1px solid var(--border-gold);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    z-index: var(--z-nav);
+    padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--text-muted);
+    transition: color var(--transition-fast);
+    padding: var(--space-2);
+    position: relative;
+}
+
+.nav-item:hover {
+    color: var(--text-secondary);
+}
+
+.nav-item.is-active {
+    color: var(--gold-primary);
+}
+
+.nav-item .material-symbols-outlined {
+    font-size: 2.4rem;
+}
+
+.nav-item__label {
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+}
+
+/* ---- Form Group ---- */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+}
+
+.form-label {
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-secondary);
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (min-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .stats-row {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .app-shell {
+        padding-left: var(--space-6);
+        padding-right: var(--space-6);
+    }
+}

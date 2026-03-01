@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness Flow - Streak Tracking</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f47b25",
+                        "primary-glow": "#ff9e5e",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221710",
+                        "card-dark": "#2c241b", // Slightly lighter than background for cards
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "2xl": "2rem",
+                        "full": "9999px"
+                    },
+                    boxShadow: {
+                        'neon': '0 0 20px rgba(244, 123, 37, 0.4), 0 0 60px rgba(244, 123, 37, 0.2)',
+                        'inner-light': 'inset 0 1px 0 0 rgba(255, 255, 255, 0.05)',
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom gradient text utility since tailwind sometimes clips complex gradients on icons */
+        .text-gradient-fire {
+            background: linear-gradient(180deg, #f47b25 0%, #d94518 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .fire-glow {
+            filter: drop-shadow(0 0 15px rgba(244, 123, 37, 0.6));
+            animation: pulse-glow 3s infinite ease-in-out;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { filter: drop-shadow(0 0 15px rgba(244, 123, 37, 0.6)); }
+            50% { filter: drop-shadow(0 0 25px rgba(244, 123, 37, 0.9)); }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen flex justify-center font-display antialiased">
+<!-- Main Container -->
+<div class="relative flex h-full min-h-screen w-full max-w-md flex-col overflow-hidden bg-background-light dark:bg-background-dark text-slate-900 dark:text-white transition-colors duration-200">
+<!-- Header -->
+<header class="flex items-center justify-between p-4 z-10">
+<button class="flex size-10 items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-colors backdrop-blur-sm">
+<span class="material-symbols-outlined text-white" style="font-size: 24px;">arrow_back_ios_new</span>
+</button>
+<h2 class="text-white text-lg font-bold tracking-tight">Your Streak</h2>
+<button class="flex size-10 items-center justify-center rounded-full bg-white/5 hover:bg-white/10 transition-colors backdrop-blur-sm">
+<span class="material-symbols-outlined text-white" style="font-size: 24px;">ios_share</span>
+</button>
+</header>
+<!-- Main Scrollable Content -->
+<main class="flex-1 flex flex-col gap-8 p-6 overflow-y-auto pb-24">
+<!-- Hero Section: Fire & Streak -->
+<section class="flex flex-col items-center justify-center mt-4">
+<div class="relative flex flex-col items-center justify-center">
+<!-- Glow Background Layer -->
+<div class="absolute inset-0 bg-primary/20 blur-[60px] rounded-full scale-150"></div>
+<!-- Fire Icon -->
+<div class="relative z-10 mb-2 fire-glow">
+<span class="material-symbols-outlined text-gradient-fire" style="font-size: 140px; font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;">
+                            local_fire_department
+                        </span>
+</div>
+<!-- Streak Number -->
+<div class="relative z-10 flex flex-col items-center">
+<h1 class="text-6xl font-extrabold tracking-tighter text-white drop-shadow-lg">
+                            15
+                        </h1>
+<p class="text-primary font-bold tracking-[0.2em] text-sm uppercase mt-1">Days on Fire</p>
+</div>
+</div>
+</section>
+<!-- Weekly Heatmap Calendar -->
+<section class="flex flex-col gap-4">
+<div class="flex justify-between items-end px-1">
+<h3 class="text-white/80 text-sm font-semibold">Last 7 Days</h3>
+<span class="text-xs text-primary font-medium">Perfect Week!</span>
+</div>
+<div class="w-full p-4 rounded-2xl bg-card-dark shadow-inner-light border border-white/5 flex justify-between items-center">
+<!-- Monday (Fire) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<span class="text-xs font-medium text-white/50 group-hover:text-white transition-colors">M</span>
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shadow-[0_0_10px_rgba(244,123,37,0.2)]">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<!-- Tuesday (Fire) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<span class="text-xs font-medium text-white/50 group-hover:text-white transition-colors">T</span>
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shadow-[0_0_10px_rgba(244,123,37,0.2)]">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<!-- Wednesday (Fire) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<span class="text-xs font-medium text-white/50 group-hover:text-white transition-colors">W</span>
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shadow-[0_0_10px_rgba(244,123,37,0.2)]">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<!-- Thursday (Missed/Dim) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer opacity-50">
+<span class="text-xs font-medium text-white/30">T</span>
+<div class="size-8 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-white/20 text-sm">circle</span>
+</div>
+</div>
+<!-- Friday (Fire) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<span class="text-xs font-medium text-white/50 group-hover:text-white transition-colors">F</span>
+<div class="size-8 rounded-full bg-primary/10 flex items-center justify-center border border-primary/20 shadow-[0_0_10px_rgba(244,123,37,0.2)]">
+<span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+<!-- Saturday (Missed/Dim) -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer opacity-50">
+<span class="text-xs font-medium text-white/30">S</span>
+<div class="size-8 rounded-full bg-white/5 flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-white/20 text-sm">circle</span>
+</div>
+</div>
+<!-- Sunday (Current Day / Highlighted) -->
+<div class="flex flex-col items-center gap-2 relative">
+<!-- Current day indicator -->
+<div class="absolute -top-1 right-0 size-2 bg-primary rounded-full animate-pulse shadow-neon"></div>
+<span class="text-xs font-bold text-white">S</span>
+<div class="size-8 rounded-full bg-gradient-to-br from-primary to-orange-600 flex items-center justify-center border border-primary/50 shadow-neon">
+<span class="material-symbols-outlined text-white text-lg" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Motivation Card & Progress -->
+<section class="rounded-2xl bg-card-dark p-6 border border-white/5 shadow-inner-light flex flex-col gap-4">
+<div class="flex gap-4 items-start">
+<div class="p-3 bg-primary/20 rounded-xl text-primary shrink-0">
+<span class="material-symbols-outlined" style="font-size: 28px;">military_tech</span>
+</div>
+<div>
+<h4 class="text-white font-bold text-lg leading-tight">Keep the fire burning!</h4>
+<p class="text-white/60 text-sm mt-1">You're stronger than yesterday.</p>
+</div>
+</div>
+<div class="mt-2 space-y-2">
+<div class="flex justify-between text-xs font-medium uppercase tracking-wider">
+<span class="text-white/50">Progress to 20 Day Badge</span>
+<span class="text-primary">3 Days Left</span>
+</div>
+<!-- Progress Bar -->
+<div class="h-3 w-full bg-black/40 rounded-full overflow-hidden relative">
+<!-- Glow behind the bar -->
+<div class="absolute top-0 left-0 h-full w-[75%] bg-primary/20 blur-[4px]"></div>
+<!-- Actual bar -->
+<div class="h-full bg-gradient-to-r from-orange-600 to-primary rounded-full relative" style="width: 75%;">
+<!-- Shine effect on bar -->
+<div class="absolute top-0 right-0 bottom-0 w-[2px] bg-white/50 blur-[1px]"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Action Button Area -->
+<div class="absolute bottom-6 left-0 right-0 px-6">
+<button class="w-full bg-gradient-to-r from-orange-600 to-primary text-white font-bold h-14 rounded-xl shadow-[0_8px_30px_rgb(244,123,37,0.3)] flex items-center justify-center gap-2 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">check_circle</span>
+                Check In Today
+            </button>
+</div>
+</div>
+</body></html>
